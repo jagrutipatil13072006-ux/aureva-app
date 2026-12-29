@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;700&display=swap');
+:root{--bg:#F5F0E8;--card:#FFFCF6;--ink:#171B24;--line:#ddd4c6;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#171B24;--card:#222631;--ink:#F5F0E8;--line:#3a3d49;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Manrope,system-ui,sans-serif}
+header{background:#171B24;color:#F5F0E8;padding:24px max(20px,calc(50% - 520px));border-bottom:2px solid #C7A77A}
+header p{margin:0}
+h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0}
+h1{font-size:2.2rem;color:#C7A77A}h2{font-size:1.4rem;margin-bottom:8px}
+main{max-width:1080px;margin:auto;padding:24px 20px;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start}
+main>p{grid-column:1/-1;margin:0}
+main>p:empty{display:none}
+main>form:only-child{width:100%;max-width:440px;justify-self:center;grid-column:1/-1;margin-top:32px}
+section,main>form{background:var(--card);border:1px solid var(--line);border-top:3px solid #829487;border-radius:4px 4px 14px 14px;padding:20px}
+section>div{border-left:2px solid #C7A77A;padding-left:16px;margin-bottom:16px}
+input,select,button{font:inherit;border-radius:6px;border:1px solid var(--line);padding:10px 12px;margin:4px 0;background:var(--card);color:var(--ink)}
+input,select{width:100%}
+button{background:#30313B;color:#F5F0E8;border-color:#C7A77A;font-weight:700;cursor:pointer;margin-right:8px}
+button:hover{background:#454654}
+:focus-visible{outline:2px solid #A99BC4;outline-offset:2px}
+@media(max-width:480px){main{padding:16px 12px}main button{width:100%}}
